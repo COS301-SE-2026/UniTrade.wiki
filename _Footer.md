@@ -1,1 +1,0 @@
-This the footer of Home UniTrade by DevNexus
